@@ -23,7 +23,10 @@ TensorFlow, OpenCV ve MediaPipe ile görüntü işleme ve bilgisayarlı görü m
 | **DevOps & test** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
 
 ### Öne çıkan projeler
+[**Nöbetçi – Mini SIEM**](https://github.com/tubanurbirgul/nobetci) [![CI](https://github.com/tubanurbirgul/nobetci/actions/workflows/ci.yml/badge.svg)](https://github.com/tubanurbirgul/nobetci/actions/workflows/ci.yml)
 
+SSH, Apache ve Windows loglarından saldırı tespit eden mini SIEM. YAML kural motoru (12 kural, MITRE ATT&CK eşlemeli), etiketli simülasyonla ölçülen doğruluk (precision 0.84 / recall 0.94), rollü web paneli, WebSocket ile canlı alarm, saldırı haritası ve maskelenmiş veriyle yapay zekâ (RAG) alarm açıklaması. 92 otomatik test, CI'da ölçüm eşiği, gitleaks ve Docker.
+`Python` `Flask` `SQLAlchemy` `JWT` `Socket.IO` `RAG` `pytest` `Docker`
 #### [JWT Yönetim Paneli](https://github.com/tubanurbirgul/jwt-yonetim-paneli) &nbsp; [![CI](https://github.com/tubanurbirgul/jwt-yonetim-paneli/actions/workflows/ci.yml/badge.svg)](https://github.com/tubanurbirgul/jwt-yonetim-paneli/actions/workflows/ci.yml)
 ASP.NET Core 10 ile MVC arayüzü ve REST API sunan yönetim paneli.
 Refresh token rotasyonu ve çalınmış token tespiti, oturum yönetimi, hesap kilitleme, rate limiting, CSP,
