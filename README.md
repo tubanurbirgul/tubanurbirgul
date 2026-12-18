@@ -43,8 +43,6 @@ Modelin ne yaptığı (ör. el hareketi tanıma), hangi veriyle eğitildiği ve 
 
 ### İletişim
 
-İş birliği ve iş fırsatları için bana ulaşabilirsiniz.
-<!-- Hesap/adres eklemek istersen yorum işaretlerini kaldır ve kendi bilgilerini yaz:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/KULLANICI-ADIN)
-[![E-posta](https://img.shields.io/badge/E--posta-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:E-POSTA-ADRESIN)
--->
+İş birliği ve iş fırsatları için bana LinkedIn üzerinden ulaşabilirsiniz.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tubanurbirgul-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tubanurbirgul)
