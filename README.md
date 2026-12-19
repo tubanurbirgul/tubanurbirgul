@@ -23,10 +23,17 @@ TensorFlow, OpenCV ve MediaPipe ile görüntü işleme ve bilgisayarlı görü m
 | **DevOps & test** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) |
 
 ### Öne çıkan projeler
-[Nöbetçi](https://github.com/tubanurbirgul/nobetci) [![CI](https://github.com/tubanurbirgul/nobetci/actions/workflows/ci.yml/badge.svg)](https://github.com/tubanurbirgul/nobetci/actions/workflows/ci.yml)
 
+#### [Jest Kontrol](https://github.com/tubanurbirgul/jest-kontrol) &nbsp; [![CI](https://github.com/tubanurbirgul/jest-kontrol/actions/workflows/ci.yml/badge.svg)](https://github.com/tubanurbirgul/jest-kontrol/actions/workflows/ci.yml)
+Bilgisayarı kamera önündeki el hareketleriyle kontrol eden uygulama (oynat/duraklat, ses, ileri/geri sarma).
+MediaPipe ile el noktalarını çıkarıyor, kendi topladığım 3.000 örnekle TensorFlow'da eğittiğim modelle 7 hareketi sınıflandırıyor.
+Parmak açısı özellikleri ve 3B eğme veri artırma ile benzer hareketlerin karışmasını çözdüm; model TFLite'a dönüştürüldü (27,9 KB).
+Test setinde %100 doğruluk, 58 otomatik test ve CI.
+<br>`Python` `TensorFlow` `TFLite` `MediaPipe` `OpenCV` `pytest`
+
+#### [Nöbetçi](https://github.com/tubanurbirgul/nobetci) &nbsp; [![CI](https://github.com/tubanurbirgul/nobetci/actions/workflows/ci.yml/badge.svg)](https://github.com/tubanurbirgul/nobetci/actions/workflows/ci.yml)
 Log dosyalarından saldırı tespit eden küçük bir güvenlik izleme uygulaması. Kural tabanlı tespit, web paneli ve testler.
-`Python` `Flask` `SQLite` `pytest` `Docker`
+<br>`Python` `Flask` `SQLite` `pytest` `Docker`
 
 #### [JWT Yönetim Paneli](https://github.com/tubanurbirgul/jwt-yonetim-paneli) &nbsp; [![CI](https://github.com/tubanurbirgul/jwt-yonetim-paneli/actions/workflows/ci.yml/badge.svg)](https://github.com/tubanurbirgul/jwt-yonetim-paneli/actions/workflows/ci.yml)
 ASP.NET Core 10 ile MVC arayüzü ve REST API sunan yönetim paneli.
@@ -38,12 +45,6 @@ ProblemDetails ile standart hata yanıtları. 89 otomatik test, CI, Dependabot v
 Ekipler için görev takip uygulaması: liste, kanban, takvim ve özet panel görünümleri.
 Kullanıcı ve ekip yönetimi, aktivite geçmişi, açık/koyu tema. pytest ile testler, CI ve Docker.
 <br>`Python` `Flask` `SQLite` `pytest` `Docker`
-
-<!-- Yapay zekâ projeni GitHub'a yükleyince bu yorum işaretlerini kaldırıp bilgileri doldur:
-#### [Proje Adı](https://github.com/tubanurbirgul/DEPO-ADI)
-Modelin ne yaptığı (ör. el hareketi tanıma), hangi veriyle eğitildiği ve elde edilen sonuç (ör. %92 doğruluk).
-<br>`Python` `TensorFlow` `OpenCV` `MediaPipe`
--->
 
 ### İletişim
 
